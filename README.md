@@ -2,6 +2,8 @@
 
 Named for Sazgar. Turns the edges of your MacBook trackpad (or Magic Trackpad) into controls.
 
+<img src="docs/settings.png" alt="Sazo settings window" width="420">
+
 Default setup:
 
 | Where | Gesture | Does |

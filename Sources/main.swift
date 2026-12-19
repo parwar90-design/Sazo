@@ -329,7 +329,7 @@ struct TrackpadDiagram: View {
                 .padding(14)
             }
         }
-        .frame(height: 150)
+        .frame(height: 120)
         .padding(.vertical, 4)
     }
 }
@@ -377,11 +377,8 @@ struct SettingsView: View {
                 picker("Right edge", $s.rightAction)
                 picker("Top edge", $s.topAction)
                 picker("Bottom edge", $s.bottomAction)
-            }
-
-            Section("Top-right corner") {
-                Toggle("Double-tap the corner", isOn: $s.cornerEnabled)
-                Picker("Action", selection: $s.cornerAction) {
+                Toggle("Double-tap top-right corner", isOn: $s.cornerEnabled)
+                Picker("Corner action", selection: $s.cornerAction) {
                     ForEach(CornerAction.allCases) { Text($0.title).tag($0) }
                 }
                 .disabled(!s.cornerEnabled)
@@ -403,9 +400,6 @@ struct SettingsView: View {
                     }
                 }
                 Toggle("Tick under your finger", isOn: $s.ticks)
-            }
-
-            Section {
                 HStack {
                     Spacer()
                     Button("Reset to defaults") { s.reset() }
@@ -413,7 +407,7 @@ struct SettingsView: View {
             }
         }
         .formStyle(.grouped)
-        .frame(width: 460, height: 830)
+        .frame(width: 460, height: 750)
         .onReceive(timer) { _ in trusted = AXIsProcessTrusted() }
     }
 }

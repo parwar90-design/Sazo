@@ -329,7 +329,7 @@ struct TrackpadDiagram: View {
                 .padding(14)
             }
         }
-        .frame(height: 170)
+        .frame(height: 150)
         .padding(.vertical, 4)
     }
 }
@@ -413,7 +413,7 @@ struct SettingsView: View {
             }
         }
         .formStyle(.grouped)
-        .frame(width: 460, height: 720)
+        .frame(width: 460, height: 830)
         .onReceive(timer) { _ in trusted = AXIsProcessTrusted() }
     }
 }
